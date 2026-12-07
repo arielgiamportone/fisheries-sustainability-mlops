@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "fisheries-sustainability-mlops: deep learning y redes bayesianas para la sostenibilidad pesquera"
+abstract: >-
+  Proyecto MLOps de extremo a extremo con deep learning y redes bayesianas aplicado a la sostenibilidad pesquera.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/fisheries-sustainability-mlops"
+keywords:
+  - "fisheries"
+  - "sustainability"
+  - "MLOps"
+  - "Bayesian networks"
+  - "deep learning"
