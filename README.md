@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de fisheries-sustainability-mlops"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="assets/logos/logo-full.svg" alt="Ariel Luján Giamportone — Data Science & AI | Fisheries Engineer" width="420"/>
 </p>
@@ -552,7 +556,7 @@ Este proyecto está bajo licencia MIT. Ver [LICENSE](LICENSE) para más detalles
 | 💼 **LinkedIn** | [linkedin.com/in/agiamportone](https://www.linkedin.com/in/agiamportone/) |
 | 💻 **GitHub** | [github.com/arielgiamportone](https://github.com/arielgiamportone) |
 | 📚 **ResearchGate** | [Ariel-Lujan-Giamportone](https://www.researchgate.net/profile/Ariel-Lujan-Giamportone) |
-| 📧 **Contacto** | giamprtone1@gmail.com |
+| 💼 **Contacto** | [LinkedIn](https://www.linkedin.com/in/agiamportone/) · [issues del repositorio](https://github.com/arielgiamportone/fisheries-sustainability-mlops/issues) |
 
 ---
 
